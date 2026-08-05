@@ -4,17 +4,54 @@ import { useState, type FormEvent } from "react";
 
 type EarlyAccessFormProps = {
   variant?: "light" | "dark";
+  source?: string;
 };
 
-export function EarlyAccessForm({ variant = "light" }: EarlyAccessFormProps) {
+export function EarlyAccessForm({
+  variant = "light",
+  source = "website",
+}: EarlyAccessFormProps) {
   const [email, setEmail] = useState("");
-  const [status, setStatus] = useState<"idle" | "success">("idle");
+  const [honeypot, setHoneypot] = useState("");
+  const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">(
+    "idle",
+  );
+  const [message, setMessage] = useState("");
 
-  function onSubmit(e: FormEvent) {
+  async function onSubmit(e: FormEvent) {
     e.preventDefault();
-    if (!email.trim()) return;
-    setStatus("success");
-    setEmail("");
+    if (!email.trim() || status === "loading") return;
+
+    setStatus("loading");
+    setMessage("");
+
+    try {
+      const res = await fetch("/api/waitlist", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          email,
+          website: honeypot,
+          source,
+        }),
+      });
+
+      const data = (await res.json()) as { ok?: boolean; error?: string };
+
+      if (!res.ok) {
+        setStatus("error");
+        setMessage(data.error || "Something went wrong. Please try again.");
+        return;
+      }
+
+      setStatus("success");
+      setMessage("You're on the list — we'll be in touch.");
+      setEmail("");
+      setHoneypot("");
+    } catch {
+      setStatus("error");
+      setMessage("Something went wrong. Please try again.");
+    }
   }
 
   const inputClass =
@@ -39,32 +76,42 @@ export function EarlyAccessForm({ variant = "light" }: EarlyAccessFormProps) {
           tabIndex={-1}
           autoComplete="off"
           aria-hidden="true"
-          name="_gotcha"
+          name="website"
           className="absolute -left-[9999px]"
-          defaultValue=""
+          value={honeypot}
+          onChange={(e) => setHoneypot(e.target.value)}
         />
         <input
           type="email"
           required
           placeholder="Enter your email"
           value={email}
+          disabled={status === "loading"}
           onChange={(e) => {
             setEmail(e.target.value);
-            if (status === "success") setStatus("idle");
+            if (status === "success" || status === "error") setStatus("idle");
           }}
           className={inputClass}
         />
-        <button type="submit" className={buttonClass}>
-          Get early access
+        <button
+          type="submit"
+          disabled={status === "loading"}
+          className={buttonClass}
+        >
+          {status === "loading" ? "Submitting…" : "Get early access"}
         </button>
       </form>
-      {status === "success" && (
+      {(status === "success" || status === "error") && message && (
         <p
           className={`mt-2 text-sm ${
-            variant === "dark" ? "text-white/80" : "text-primary"
+            status === "error"
+              ? "text-red-500"
+              : variant === "dark"
+                ? "text-white/80"
+                : "text-primary"
           }`}
         >
-          You&apos;re on the list — we&apos;ll be in touch.
+          {message}
         </p>
       )}
     </div>

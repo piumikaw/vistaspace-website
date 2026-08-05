@@ -97,14 +97,6 @@ export function Footer() {
                   How It Works
                 </Link>
               </li>
-              <li>
-                <Link
-                  href="/about"
-                  className="text-sm text-muted-foreground hover:text-foreground transition-colors duration-200"
-                >
-                  About
-                </Link>
-              </li>
             </ul>
           </div>
         </div>

@@ -44,7 +44,7 @@ export function BeforeAfterSlider() {
         src="/images/home/after-room.png"
         alt="Room after VistaSpace AI redesign"
         fill
-        className="object-cover object-bottom pointer-events-none"
+        className="object-cover object-top pointer-events-none"
         sizes="100vw"
         draggable={false}
       />
@@ -60,7 +60,7 @@ export function BeforeAfterSlider() {
           src="/images/home/before-room.png"
           alt="Room before VistaSpace redesign"
           fill
-          className="object-cover object-bottom"
+          className="object-cover object-top"
           sizes="100vw"
           draggable={false}
         />

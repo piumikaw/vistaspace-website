@@ -57,7 +57,7 @@ export function Hero() {
                 <Clock size={16} aria-hidden="true" />
                 Coming soon to iOS & Android
               </div>
-              <EarlyAccessForm />
+              <EarlyAccessForm source="hero" />
             </FadeIn>
           </div>
 

@@ -8,7 +8,6 @@ import { useEffect, useState } from "react";
 const nav = [
   { href: "/#features", label: "Features" },
   { href: "/#how-it-works", label: "How It Works" },
-  { href: "/about", label: "About" },
 ];
 
 export function Header() {

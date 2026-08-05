@@ -28,7 +28,7 @@ export function Download() {
                 <Smartphone size={16} aria-hidden="true" />
                 Coming soon
               </div>
-              <EarlyAccessForm variant="dark" />
+              <EarlyAccessForm variant="dark" source="download" />
             </FadeIn>
           </div>
 
