@@ -34,7 +34,7 @@ export function BeforeAfterSlider() {
   return (
     <div
       ref={containerRef}
-      className="relative h-[520px] md:h-[640px] overflow-hidden select-none cursor-col-resize"
+      className="relative w-full aspect-[1301/1209] overflow-hidden select-none cursor-col-resize bg-muted"
       onPointerDown={onPointerDown}
       onPointerMove={onPointerMove}
       onPointerUp={onPointerUp}
@@ -44,9 +44,10 @@ export function BeforeAfterSlider() {
         src="/images/home/after-room.png"
         alt="Room after VistaSpace AI redesign"
         fill
-        className="object-cover object-top pointer-events-none"
+        className="object-cover object-center pointer-events-none"
         sizes="100vw"
         draggable={false}
+        priority
       />
       <div className="absolute top-6 right-6 bg-primary text-primary-foreground rounded-full px-4 py-1.5 text-xs font-bold pointer-events-none z-10">
         After
@@ -60,7 +61,7 @@ export function BeforeAfterSlider() {
           src="/images/home/before-room.png"
           alt="Room before VistaSpace redesign"
           fill
-          className="object-cover object-top"
+          className="object-cover object-center"
           sizes="100vw"
           draggable={false}
         />
