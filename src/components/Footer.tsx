@@ -97,6 +97,16 @@ export function Footer() {
                   How It Works
                 </Link>
               </li>
+              <li>
+                <a
+                  href="https://sovrn.co/3ja0t44"
+                  target="_blank"
+                  rel="noopener noreferrer sponsored"
+                  className="text-sm text-muted-foreground hover:text-foreground transition-colors duration-200"
+                >
+                  Shop furniture
+                </a>
+              </li>
             </ul>
           </div>
         </div>

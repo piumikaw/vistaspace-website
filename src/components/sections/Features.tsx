@@ -4,7 +4,14 @@ import Image from "next/image";
 import { Palette, ShoppingBag, Sparkles, Zap } from "lucide-react";
 import { FadeIn } from "@/components/FadeIn";
 
-const features = [
+const features: {
+  title: string;
+  description: string;
+  image: string;
+  icon: typeof Sparkles;
+  span: string;
+  href?: string;
+}[] = [
   {
     title: "AI Style Matching",
     description: "Our AI learns your taste and suggests designs tailored to you.",
@@ -33,6 +40,7 @@ const features = [
     image: "/images/home/feature-shop.jpg",
     icon: ShoppingBag,
     span: "lg:col-span-2",
+    href: "https://sovrn.co/3ja0t44",
   },
 ];
 
@@ -56,13 +64,11 @@ export function Features() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 auto-rows-[280px]">
           {features.map((feature, i) => {
             const Icon = feature.icon;
-            return (
-              <FadeIn
-                key={feature.title}
-                delay={i * 0.06}
-                y={24}
-                className={`relative rounded-3xl overflow-hidden cursor-default group shadow-sm hover:shadow-xl transition-shadow duration-300 ${feature.span}`}
-              >
+            const cardClassName = `relative block h-full rounded-3xl overflow-hidden group shadow-sm hover:shadow-xl transition-shadow duration-300 ${
+              feature.href ? "cursor-pointer" : "cursor-default"
+            }`;
+            const content = (
+              <>
                 <Image
                   src={feature.image}
                   alt={feature.title}
@@ -82,6 +88,29 @@ export function Features() {
                     {feature.description}
                   </p>
                 </div>
+              </>
+            );
+
+            return (
+              <FadeIn
+                key={feature.title}
+                delay={i * 0.06}
+                y={24}
+                className={feature.span}
+              >
+                {feature.href ? (
+                  <a
+                    href={feature.href}
+                    target="_blank"
+                    rel="noopener noreferrer sponsored"
+                    className={cardClassName}
+                    aria-label={`${feature.title} — shop furniture`}
+                  >
+                    {content}
+                  </a>
+                ) : (
+                  <div className={cardClassName}>{content}</div>
+                )}
               </FadeIn>
             );
           })}
