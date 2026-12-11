@@ -37,7 +37,7 @@ const features: {
   },
   {
     title: "Shop the Look",
-    description: "Buy the exact furniture and decor from your AI design.",
+    description: "Buy similar furniture from your AI design.",
     image: "/images/home/feature-shop.jpg",
     icon: ShoppingBag,
     span: "lg:col-span-2",

@@ -30,7 +30,8 @@ const steps = [
     title: "Swap individual pieces",
     description:
       "Tap a sofa, a rug, or a lamp and replace just that piece. Change one thing, or redo the whole room.",
-    image: "/images/home/how-it-works-4.jpg",
+    // Unsplash License, photo-1555041469-a586c61ea9bc. Free to use, including commercially.
+    image: "/images/home/how-it-works-swap.jpg",
   },
 ];
 
