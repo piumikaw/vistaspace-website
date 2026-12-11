@@ -103,13 +103,6 @@ export default function PrivacyPage() {
           the subscription payment, keep the purchase record, and, if you
           allow notifications, deliver alerts with a device token.
         </li>
-        <li>
-          <span className="text-foreground font-medium">Affiliate networks, including Sovrn.</span> If
-          you open a product link, the affiliate network receives the fact
-          that you followed that link, so a commission can be attributed if
-          you buy. The link opens in your browser. We do not send your room
-          photos, email, or name with it.
-        </li>
       </ul>
       <p>
         Account data and photos are stored in Australia. Access is limited to
@@ -123,10 +116,11 @@ export default function PrivacyPage() {
       <p>
         Your data at rest stays in Australia. Room photos and design prompts
         are processed in the United States by fal.ai and Black Forest Labs,
-        as described above. If you are in Australia, we take reasonable steps
-        so those providers handle that information consistently with the
-        Australian Privacy Principles (APP 8). This notice is how we tell you
-        about that overseas disclosure (APP 1 and APP 5).
+        as described above. Your email and name are not included. If you are
+        in Australia, we take reasonable steps so those providers handle that
+        information consistently with the Australian Privacy Principles
+        (APP 8). This notice is how we tell you about that overseas disclosure
+        (APP 1 and APP 5).
       </p>
 
       <h2 className="text-xl font-bold text-foreground pt-4">Security</h2>
@@ -140,9 +134,10 @@ export default function PrivacyPage() {
       <h2 className="text-xl font-bold text-foreground pt-4">Affiliate links</h2>
       <p>
         Some product links are affiliate links. If you buy through them we may
-        earn a commission, at no extra cost to you. Those purchases are with
-        the retailer, not with Apple or Google, and they are not billed as an
-        in-app purchase.
+        earn a commission, at no extra cost to you. The link opens in your
+        browser, and the purchase is with the retailer, not with Apple or
+        Google. It is not billed as an in-app purchase. We do not send your
+        name, email, or room photo with that link.
       </p>
 
       <h2 className="text-xl font-bold text-foreground pt-4">Communications</h2>
