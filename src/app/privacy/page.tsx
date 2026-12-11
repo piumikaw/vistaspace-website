@@ -3,37 +3,59 @@ import { LegalPage } from "@/components/LegalPage";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "VistaSpace privacy policy.",
+  description: "VistaSpace app privacy policy.",
+  robots: "noindex, nofollow",
 };
 
 export default function PrivacyPage() {
   return (
     <LegalPage title="Privacy Policy" updated="August 5, 2026">
       <p>
-        VistaSpace (&quot;we&quot;, &quot;us&quot;) respects your privacy. This
-        policy explains what information we collect when you use our website and
-        waitlist, and how we use it.
+        We store your email, name, room photos, generated designs, and the
+        preferences you set in the VistaSpace app. Room photos are private to
+        your account.
       </p>
       <h2 className="text-xl font-bold text-foreground pt-4">
-        Information we collect
+        Cross-border data processing
       </h2>
       <p>
-        When you join the early access waitlist, we collect the email address
-        you provide. We may also collect basic analytics about how you use this
-        site (pages visited, device type) to improve the experience.
+        Your data at rest stays in Australia. Room photos and generated images
+        are transiently processed by US-hosted AI providers (fal.ai and Black
+        Forest Labs) to detect furniture and create designs. Only the image and
+        the design prompt leave Australia. Your account email and name are not
+        sent to those AI providers. This is a cross-border disclosure under
+        Australian Privacy Principle 8 (APP 8).
       </p>
       <h2 className="text-xl font-bold text-foreground pt-4">
-        How we use information
+        Affiliate links
       </h2>
       <p>
-        We use your email to notify you about the VistaSpace launch and related
-        product updates. We do not sell your personal information.
+        Some product links are affiliate links. If you buy through them we may
+        earn a commission, at no extra cost to you. Affiliate links open in
+        your browser.
+      </p>
+      <h2 className="text-xl font-bold text-foreground pt-4">
+        Communications
+      </h2>
+      <p>
+        Notification and marketing messages are off until you opt in, except
+        generation-complete alerts which follow the toggle in Settings. You can
+        turn off anonymous usage analytics in Settings. That preference is
+        stored with your account.
+      </p>
+      <h2 className="text-xl font-bold text-foreground pt-4">
+        Account deletion
+      </h2>
+      <p>
+        Deleting your account removes your personal information and photos from
+        our database and storage. An App Store or Google Play subscription is
+        not cancelled by deletion.
       </p>
       <h2 className="text-xl font-bold text-foreground pt-4">Contact</h2>
       <p>
         Questions about this policy? Reach out at{" "}
-        <a className="text-primary underline" href="mailto:hello@vistaspace.app">
-          hello@vistaspace.app
+        <a className="text-primary underline" href="mailto:support@vistaspace.app">
+          support@vistaspace.app
         </a>
         .
       </p>
