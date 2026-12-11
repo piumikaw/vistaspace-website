@@ -17,23 +17,23 @@ const jakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: "VistaSpace — AI Interior Designer App",
-    template: "%s — VistaSpace",
+    default: "VistaSpace: AI Interior Designer",
+    template: "%s | VistaSpace",
   },
   description:
-    "Transform any room with AI. VistaSpace redesigns your space in seconds — snap a photo, choose a style, and see the magic. Free to download.",
+    "Turn any room into a new design with AI. Snap a photo, pick a style, and see it change in seconds. Free to download.",
   metadataBase: new URL("https://vistaspace.app"),
   openGraph: {
-    title: "VistaSpace — AI Interior Designer App",
+    title: "VistaSpace: AI Interior Designer",
     description:
-      "Transform any room with AI. Snap a photo, choose a style, see the magic.",
+      "Turn any room into a new design with AI. Snap a photo, pick a style, and see it change.",
     type: "website",
     url: "https://vistaspace.app",
   },
   twitter: {
     card: "summary_large_image",
-    title: "VistaSpace — AI Interior Designer App",
-    description: "Transform any room with AI in seconds.",
+    title: "VistaSpace: AI Interior Designer",
+    description: "Turn any room into a new design with AI, in seconds.",
   },
 };
 

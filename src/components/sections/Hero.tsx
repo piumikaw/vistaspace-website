@@ -47,8 +47,8 @@ export function Hero() {
 
             <FadeIn delay={0.16}>
               <p className="text-lg text-muted-foreground leading-relaxed max-w-md">
-                Snap a photo of any room and watch VistaSpace transform it into
-                your dream space — in seconds. No designer needed.
+                Snap a photo of any room and watch VistaSpace turn it into
+                the space you want, in seconds. No designer needed.
               </p>
             </FadeIn>
 

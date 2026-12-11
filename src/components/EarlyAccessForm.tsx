@@ -45,7 +45,7 @@ export function EarlyAccessForm({
       }
 
       setStatus("success");
-      setMessage("You're on the list — we'll be in touch.");
+      setMessage("You're on the list. We'll be in touch.");
       setEmail("");
       setHoneypot("");
     } catch {

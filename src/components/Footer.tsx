@@ -59,8 +59,8 @@ export function Footer() {
               />
             </Link>
             <p className="text-sm text-muted-foreground leading-relaxed max-w-xs">
-              Transform any room with the power of AI. Beautiful interiors made
-              simple — for everyone.
+              Turn any room into a beautiful interior with AI. Simple enough
+              for everyone.
             </p>
             <div className="flex items-center gap-3 mt-6">
               {social.map(({ href, label, Icon }) => (

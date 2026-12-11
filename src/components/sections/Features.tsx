@@ -30,7 +30,7 @@ const features: {
   {
     title: "Multiple Design Styles",
     description:
-      "From minimal to maximalist — explore a wide range of aesthetics to find your perfect style.",
+      "Go from quiet and minimal to bold and full. Browse styles until one feels like you.",
     image: "/images/home/feature-styles.jpg",
     icon: Palette,
     span: "lg:col-span-1",
@@ -105,7 +105,7 @@ export function Features() {
                     target="_blank"
                     rel="noopener noreferrer sponsored"
                     className={cardClassName}
-                    aria-label={`${feature.title} — shop furniture`}
+                    aria-label={`${feature.title}, shop furniture`}
                   >
                     {content}
                   </a>

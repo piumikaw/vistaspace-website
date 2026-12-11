@@ -29,7 +29,7 @@ const steps = [
     n: "04",
     title: "Swap individual pieces",
     description:
-      "Tap any item in the room — a sofa, a rug, a lamp — and let AI replace just that piece. Redesign one thing at a time, or everything at once.",
+      "Tap a sofa, a rug, or a lamp and replace just that piece. Change one thing, or redo the whole room.",
     image: "/images/home/how-it-works-4.jpg",
   },
 ];
