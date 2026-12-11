@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalPage title="Privacy Policy" updated="August 5, 2026">
+    <LegalPage title="Privacy Policy" updated="December 11, 2026">
       <p>
         We store your email, name, room photos, generated designs, and the
         preferences you set in the VistaSpace app. Room photos are private to
@@ -23,8 +23,8 @@ export default function PrivacyPage() {
         are transiently processed by US-hosted AI providers (fal.ai and Black
         Forest Labs) to detect furniture and create designs. Only the image and
         the design prompt leave Australia. Your account email and name are not
-        sent to those AI providers. This is a cross-border disclosure under
-        Australian Privacy Principle 8 (APP 8).
+        sent to those AI providers. If you are in Australia, this overseas
+        processing is disclosed under Australian Privacy Principle 8 (APP 8).
       </p>
       <h2 className="text-xl font-bold text-foreground pt-4">
         Affiliate links
