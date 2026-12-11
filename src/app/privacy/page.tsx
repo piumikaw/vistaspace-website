@@ -148,17 +148,6 @@ export default function PrivacyPage() {
         analytics there.
       </p>
 
-      <h2 className="text-xl font-bold text-foreground pt-4">Children</h2>
-      <p>
-        VistaSpace is not for children under 13. We do not knowingly collect
-        personal information from a child under 13. If you believe a child has
-        given us personal information, email{" "}
-        <a className="text-primary underline" href="mailto:support@vistaspace.app">
-          support@vistaspace.app
-        </a>{" "}
-        and we will delete it.
-      </p>
-
       <h2
         id="account-deletion"
         className="text-xl font-bold text-foreground pt-4 scroll-mt-28"

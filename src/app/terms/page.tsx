@@ -21,8 +21,8 @@ export default function TermsPage() {
         describes how we handle personal information.
       </p>
       <p>
-        You must be at least 13 years old, and old enough to agree to these
-        terms and to the terms of the app store that distributes the app.
+        You must be old enough to agree to these terms and to the terms of the
+        app store that distributes the app.
       </p>
 
       <h2 className="text-xl font-bold text-foreground pt-4">The app</h2>
