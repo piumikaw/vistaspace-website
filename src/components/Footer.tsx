@@ -117,6 +117,18 @@ export function Footer() {
           </p>
           <div className="flex items-center gap-6">
             <Link
+              href="/privacy"
+              className="text-xs text-muted-foreground hover:text-foreground transition-colors"
+            >
+              Privacy
+            </Link>
+            <Link
+              href="/terms"
+              className="text-xs text-muted-foreground hover:text-foreground transition-colors"
+            >
+              Terms
+            </Link>
+            <Link
               href="/cookies"
               className="text-xs text-muted-foreground hover:text-foreground transition-colors"
             >
