@@ -1,22 +1,23 @@
 "use client";
 
 import Image from "next/image";
-import { Palette, ShoppingBag, Sparkles, Zap } from "lucide-react";
+import { Palette, ShoppingBag, Sofa, Zap } from "lucide-react";
 import { FadeIn } from "@/components/FadeIn";
 
 const features: {
   title: string;
   description: string;
   image: string;
-  icon: typeof Sparkles;
+  icon: typeof Sofa;
   span: string;
   href?: string;
 }[] = [
   {
-    title: "AI Style Matching",
-    description: "Our AI learns your taste and suggests designs tailored to you.",
-    image: "/images/home/feature-ai-style.jpg",
-    icon: Sparkles,
+    title: "Replace Furniture",
+    description:
+      "Swap a sofa, chair, or lamp in your photo. The rest of the room stays exactly as it is.",
+    image: "/images/home/feature-replace-furniture.jpg",
+    icon: Sofa,
     span: "lg:col-span-2",
   },
   {
